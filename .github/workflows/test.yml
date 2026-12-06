@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v7
       # The tests import the robot SDK: PyGObject builds against cairo and
       # girepository, and the SDK asks gi for the GStreamer typelibs. LeRobot
       # encodes episode video with ffmpeg.
